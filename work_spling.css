@@ -1,0 +1,46 @@
+body {
+  font-size: xx-large;
+  color: #000000;
+  background: linear-gradient(90deg, #00FF7F, #94ffd3);
+  font-family:serif;
+}
+h1{
+
+  padding: 0.5em;
+  color: #494949;
+  background: linear-gradient(90deg, #94ffd3, #94FF7F);
+  border-left: solid 2px #64F9C1;
+
+}
+h2{
+
+  padding: 0.5em;
+  color: #494949;
+  background: #fffaf4;
+  border-left: solid 2px #64F9C1;
+
+}
+h3{
+
+  padding: 0.5em;
+  color: #ef93b6;
+  background: #fffaf4;
+  border-left: solid 5px #64F9C1;
+
+}
+h4{
+
+  padding: 0.5em;
+  color: ##E86767;
+  background: ##ecdeff;
+  border-left: solid 5px #64F9C1;
+
+}
+h5{
+
+  padding: 0.5em;
+  color: #ffffff;
+  background: ###080808;
+  border-left: solid 5px #64F9C1;
+
+}
